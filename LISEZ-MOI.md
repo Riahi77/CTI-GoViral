@@ -36,3 +36,7 @@ Pour l'analyse de résultats, prépare un CSV avec au minimum `reel_id` et `view
 6. Aucune garantie de vues : un score augmente les chances, il ne prédit rien.
 
 Tu relis et tu publies toi-même : la compétence ne touche à aucun compte.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE). Créé par [Cloud Tech Innovation](https://www.cloudtechinnovation.com).

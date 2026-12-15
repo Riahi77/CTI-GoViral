@@ -36,3 +36,7 @@ For results analysis, prepare a CSV with at least `reel_id` and `views` (more co
 6. No view guarantee: a score raises the odds, it predicts nothing.
 
 You review and publish yourself: the skill never touches an account.
+
+## License / Licence
+
+MIT — see [LICENSE](LICENSE). Made by [Cloud Tech Innovation](https://www.cloudtechinnovation.com).
