@@ -6,7 +6,27 @@ Une compétence (skill) pour **Claude Code** et **Claude** qui t'aide à écrire
 
 **Ce qu'elle ne fait pas :** elle ne promet jamais de vues, ne copie la vidéo de personne et ne publie rien à ta place.
 
-## Installer
+## Installer (le plus simple)
+
+Ouvre Claude Code et dis :
+
+> Télécharge et installe la compétence de ce dépôt : https://github.com/Riahi77/CTI-GoViral
+
+Claude suit les étapes ci-dessous tout seul. La compétence est déjà dézippée dans le dossier `cti-goviral/` du dépôt : il n'y a rien à dézipper.
+
+### Étapes pour Claude (à suivre exactement)
+
+1. Télécharge le dépôt : `git clone https://github.com/Riahi77/CTI-GoViral.git` dans un dossier temporaire.
+2. Copie le dossier `cti-goviral` (il contient `SKILL.md`) dans le dossier de compétences de l'utilisateur :
+   - Mac / Linux : `~/.claude/skills/`
+   - Windows : `%USERPROFILE%\.claude\skills\`
+   - Ou `.claude/skills/` à la racine du projet en cours si l'utilisateur veut une installation pour ce projet seulement.
+   Si un dossier `cti-goviral` existe déjà, remplace-le par le nouveau.
+3. Vérifie que `<dossier de compétences>/cti-goviral/SKILL.md` existe, puis supprime le clone temporaire.
+4. Dis à l'utilisateur de relancer Claude Code, puis d'essayer : « Crée-moi un Reel de 35 secondes sur [sujet] ».
+5. Ne lance, ne modifie et n'envoie rien d'autre. Ne lis pas les fichiers de l'utilisateur.
+
+## Autres méthodes d'installation
 
 Choisis **une** méthode.
 

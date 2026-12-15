@@ -6,7 +6,27 @@ A skill for **Claude Code** and **Claude** that helps you write Reels, TikToks a
 
 **What it does not do:** it never promises views, never copies anyone's video and never posts for you.
 
-## Install
+## Install (the easy way)
+
+Open Claude Code and say:
+
+> Download and install the skill in this repo: https://github.com/Riahi77/CTI-GoViral
+
+Claude follows the steps below by itself. The skill is already unzipped in the `cti-goviral/` folder of this repo, so there is nothing to unzip.
+
+### Steps for Claude (do exactly this)
+
+1. Download the repo: `git clone https://github.com/Riahi77/CTI-GoViral.git` into a temporary folder.
+2. Copy the folder `cti-goviral` (it contains `SKILL.md`) into the user's skills folder:
+   - Mac / Linux: `~/.claude/skills/`
+   - Windows: `%USERPROFILE%\.claude\skills\`
+   - Or `.claude/skills/` at the root of the current project if the user asked for a project-only install.
+   If a folder named `cti-goviral` already exists, replace it with the new one.
+3. Check that `<skills folder>/cti-goviral/SKILL.md` exists, then delete the temporary clone.
+4. Tell the user to restart Claude Code, then try: "Create me a 35-second Reel about [topic]".
+5. Do not run, change or send anything else. Do not read the user's files.
+
+## Other install methods
 
 Pick **one** method.
 
