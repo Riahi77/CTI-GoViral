@@ -6,13 +6,33 @@ Une compétence (skill) pour **Claude Code** et **Claude** qui t'aide à écrire
 
 **Ce qu'elle ne fait pas :** elle ne promet jamais de vues, ne copie la vidéo de personne et ne publie rien à ta place.
 
-## Installer (Claude Code)
+## Installer
 
-1. Sur cette page, clique sur **Code → Download ZIP** et dézippe (ou fais un `git clone`). Dedans, prends le dossier `cti-goviral`.
-2. Copie ce dossier dans :
-   - **Windows :** `C:\Users\TON_NOM\.claude\skills\` (pour tous tes projets), ou `.claude\skills\` à la racine d'un projet ;
-   - **Mac / Linux :** `~/.claude/skills/`.
-3. Relance Claude Code. La compétence s'appelle `cti-goviral`.
+Choisis **une** méthode.
+
+### A. Application Claude (claude.ai ou application de bureau) — sans dézipper
+
+1. Télécharge [`cti-goviral.zip`](https://github.com/Riahi77/CTI-GoViral/raw/main/cti-goviral.zip) (ne le dézippe **pas**).
+2. Dans Claude, ouvre **Paramètres → Capacités → Compétences** (Settings → Capabilities → Skills) et envoie ce fichier zip.
+3. Active la compétence. Les compétences demandent un abonnement éligible avec l'exécution de code activée ; si tu ne vois pas la section, ton offre ou tes réglages ne la proposent pas encore.
+
+### B. Claude Code — en ligne de commande
+
+Copie le dossier `cti-goviral` dans ton dossier de compétences :
+
+```bash
+git clone https://github.com/Riahi77/CTI-GoViral.git
+# Mac / Linux
+cp -r CTI-GoViral/cti-goviral ~/.claude/skills/
+# Windows (PowerShell)
+Copy-Item -Recurse CTI-GoViral\cti-goviral $HOME\.claude\skills\
+```
+
+Utilise `.claude/skills/` à la racine d'un projet si tu le veux pour ce projet seulement. Relance Claude Code ; la compétence s'appelle `cti-goviral`.
+
+### C. À la main
+
+Sur cette page, clique sur **Code → Download ZIP**, dézippe, puis copie le dossier `cti-goviral` dans `~/.claude/skills/` (Windows : `C:\Users\TON_NOM\.claude\skills\`).
 
 ## Utiliser
 

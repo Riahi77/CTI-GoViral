@@ -6,13 +6,33 @@ A skill for **Claude Code** and **Claude** that helps you write Reels, TikToks a
 
 **What it does not do:** it never promises views, never copies anyone's video and never posts for you.
 
-## Install (Claude Code)
+## Install
 
-1. Click **Code → Download ZIP** on this page and unzip it (or `git clone` the repo). Inside, take the folder `cti-goviral`.
-2. Copy that folder into:
-   - **Windows:** `C:\Users\YOUR_NAME\.claude\skills\` (all projects), or `.claude\skills\` at the root of a project;
-   - **Mac / Linux:** `~/.claude/skills/`.
-3. Restart Claude Code. The skill is called `cti-goviral`.
+Pick **one** method.
+
+### A. Claude app (claude.ai or desktop) — no unzip needed
+
+1. Download [`cti-goviral.zip`](https://github.com/Riahi77/CTI-GoViral/raw/main/cti-goviral.zip) (do **not** unzip it).
+2. In Claude, open **Settings → Capabilities → Skills** and upload that zip file.
+3. Switch the skill on. Skills need an eligible plan with code execution enabled; if you do not see the Skills section, your plan or settings do not offer it yet.
+
+### B. Claude Code — from the command line
+
+Copy the folder `cti-goviral` into your skills folder:
+
+```bash
+git clone https://github.com/Riahi77/CTI-GoViral.git
+# Mac / Linux
+cp -r CTI-GoViral/cti-goviral ~/.claude/skills/
+# Windows (PowerShell)
+Copy-Item -Recurse CTI-GoViral\cti-goviral $HOME\.claude\skills\
+```
+
+Use `.claude/skills/` at the root of a project instead if you want it for that project only. Restart Claude Code; the skill is called `cti-goviral`.
+
+### C. By hand
+
+Click **Code → Download ZIP** on this page, unzip, and copy the `cti-goviral` folder into `~/.claude/skills/` (Windows: `C:\Users\YOUR_NAME\.claude\skills\`).
 
 ## Use
 
