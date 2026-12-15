@@ -8,7 +8,7 @@ Une compétence (skill) pour **Claude Code** et **Claude** qui t'aide à écrire
 
 ## Installer (Claude Code)
 
-1. Dézippe `cti-goviral.zip`. Tu obtiens un dossier `cti-goviral`.
+1. Sur cette page, clique sur **Code → Download ZIP** et dézippe (ou fais un `git clone`). Dedans, prends le dossier `cti-goviral`.
 2. Copie ce dossier dans :
    - **Windows :** `C:\Users\TON_NOM\.claude\skills\` (pour tous tes projets), ou `.claude\skills\` à la racine d'un projet ;
    - **Mac / Linux :** `~/.claude/skills/`.

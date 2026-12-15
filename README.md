@@ -8,7 +8,7 @@ A skill for **Claude Code** and **Claude** that helps you write Reels, TikToks a
 
 ## Install (Claude Code)
 
-1. Unzip `cti-goviral.zip`. You get a folder `cti-goviral`.
+1. Click **Code → Download ZIP** on this page and unzip it (or `git clone` the repo). Inside, take the folder `cti-goviral`.
 2. Copy that folder into:
    - **Windows:** `C:\Users\YOUR_NAME\.claude\skills\` (all projects), or `.claude\skills\` at the root of a project;
    - **Mac / Linux:** `~/.claude/skills/`.
